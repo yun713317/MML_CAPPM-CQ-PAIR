@@ -1,0 +1,7 @@
+# Install a hardware-compatible PyTorch wheel first. The training environment used 2.8.0+cu128.
+torch==2.8.0
+numpy
+pandas
+scikit-learn
+einops
+tqdm
